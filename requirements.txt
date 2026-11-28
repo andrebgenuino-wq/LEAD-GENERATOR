@@ -1,0 +1,10 @@
+# RegenLeads — dependências do pipeline e dos geradores
+# Instalar:  python -m pip install -r requirements.txt
+pandas>=2.0
+openpyxl>=3.1      # Excel (base_v3.xlsx, planilha do piloto, CRM, revisão manual)
+xlrd>=2.0          # .xls do IBGE (fallback de municípios no score_v3.py)
+requests>=2.31     # baixa UF_MUN.csv / PAIS.csv do MDIC quando faltam
+tabulate>=0.9      # tabelas em markdown no relatorio_retornos.md
+
+# Só para os testes (tests/teste_cockpit.py):
+#   python -m pip install playwright  &&  python -m playwright install chromium

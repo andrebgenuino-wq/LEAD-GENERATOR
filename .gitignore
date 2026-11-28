@@ -24,6 +24,8 @@ UF_MUN.csv
 
 # ---- Retornos dos vendedores e exports de CRM: têm nome/e-mail/telefone de pessoas (LGPD). Nunca versionar.
 retorno_*.json
+retornos/
+rd/
 rd-station_*.csv
 historico_*.csv
 planilha_*.csv

@@ -233,3 +233,42 @@ INSIGHTS = {
                                          "Dado errado / empresa inativa"]),
 }
 ORIGEM_PADRAO = "Lead Generator"
+
+# =====================================================================================
+# 6. LEITURA DO EXPORT DO RD STATION  (analisar_rd.py) — não afeta o score
+# =====================================================================================
+# Nomes possíveis de cada coluna no export do RD (comparação sem acento e sem maiúscula).
+# PROVISÓRIO até termos um export real da conta da diretora: se o script não achar uma coluna, inclua o nome aqui.
+RD_COLUNAS_EXPORT = {
+    "cnpj": ["cnpj", "cnpj da empresa", "cnpj (empresa)"],
+    "empresa": ["empresa", "nome da empresa", "organizacao", "conta"],
+    "negociacao": ["nome da negociacao", "negociacao", "nome"],
+    "etapa": ["etapa", "etapa do funil", "estagio", "fase"],
+    "responsavel": ["responsavel", "dono", "vendedor", "usuario responsavel"],
+    "origem": ["origem", "fonte da negociacao"],
+    "motivo_perda": ["motivo de perda", "motivo da perda", "motivo perda"],
+    "data_entrega": ["data de entrega"],
+    # RD CRM: Em andamento / Vendida / Perdida. NÃO incluir "estado": no export do cockpit "Estado" é a UF.
+    "status": ["status", "status da negociacao", "situacao da negociacao"],
+    "contato": ["nome do contato", "contato", "contatos"],        # só para saber se há contato; nunca é gravado
+    "email": ["email", "e-mail", "email do contato"],             # idem
+}
+# Etapas do funil do piloto, na ordem (PILOTO_SEMANA1.md). "Perdido" pode vir de qualquer etapa.
+RD_ETAPAS = ["Entregue", "Em contato", "Reunião", "Cotação", "Ganho", "Perdido"]
+# PENDÊNCIA (confirmar no 1º export real, 04/12): no RD CRM, ganho/perda costuma ser um STATUS separado da etapa.
+# Se a coluna status existir, ela manda: "Perdida" em qualquer etapa vira Perdido; "Vendida" vira Ganho.
+RD_STATUS = {"perdida": "Perdido", "perdido": "Perdido", "vendida": "Ganho", "ganha": "Ganho", "ganho": "Ganho"}
+# Peso de "Perdido" ao escolher a negociação mais avançada da mesma conta: acima de "Entregue" (0), abaixo de "Em contato" (1)
+RD_ORDEM_PERDIDO = 0.5
+# Resultado por conta (resultado_rd.csv); etapa que não está aqui = "em andamento"
+RD_RESULTADO = {"Ganho": "ganho", "Perdido": "perdido", "Entregue": "sem tentativa"}
+# Colunas da aba Placar → etapas que contam. HIPÓTESE: revisar com a diretora quando vier o export real.
+RD_PLACAR = {
+    "Com tentativa": ["Em contato", "Reunião", "Cotação", "Ganho", "Perdido"],
+    "Contato c/ decisor": ["Reunião", "Cotação", "Ganho"],
+    "Reuniões": ["Reunião", "Cotação", "Ganho"],
+    "Cotações": ["Cotação", "Ganho"],
+    "Perdidas": ["Perdido"],
+}
+# "Contato c/ decisor" também conta negociação com contato preenchido (nome ou e-mail), se não estiver perdida
+RD_CONTATO_CONTA_COMO_DECISOR = True
