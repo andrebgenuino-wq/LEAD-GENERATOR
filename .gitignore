@@ -1,0 +1,38 @@
+# ---- Dados brutos da Receita / MDIC / IBGE (grandes, públicos, baixáveis de novo)
+*.zip
+*.ESTABELE
+*.EMPRECSV
+*CSV
+*.xls
+*.ods
+expansao/
+Empresas*/
+Cnaes/
+Municipios/
+DTB_2023/
+EXP_*.csv
+IMP_*.csv
+PAIS.csv
+UF_MUN.csv
+
+# ---- Saídas geradas (recriadas pelos scripts)
+*.csv
+*.xlsx
+*.html
+!cnaes_industriais.csv
+!cnaes_alvo.csv
+
+# ---- Retornos dos vendedores e exports de CRM: têm nome/e-mail/telefone de pessoas (LGPD). Nunca versionar.
+retorno_*.json
+rd-station_*.csv
+historico_*.csv
+planilha_*.csv
+
+# ---- Python
+__pycache__/
+*.pyc
+.venv/
+
+# ---- Relatórios gerados a partir dos retornos (recriados por analisar_retornos.py)
+relatorio_retornos.md
+insights_*.csv
