@@ -15,7 +15,15 @@ python gerar_html.py --segmento "Plásticos e Resinas,Borracha e Pneus" --grau A
 python gerar_planilha_piloto.py --vendedores "A,B,C,D,E"   # planilha do piloto (lista fixa) + importação RD
 python gerar_excel_crm.py    # planilha CRM-ready (opcional)
 python analisar_retornos.py  # lê retorno_*.json dos vendedores → insights_consolidado.csv + relatorio_retornos.md
+python analisar_rd.py --planilha piloto_semana1.xlsx   # export do RD em rd/ → placar_rd.csv, resultado_rd.csv e aba Placar
+python tests/rodar_testes.py # testes do cockpit, da planilha e do placar (rodam numa cópia temporária)
 ```
+
+Instalação: `python -m pip install -r requirements.txt`.
+
+**Cockpit por vendedor:** gere um arquivo por vendedor com `--vendedor "Nome"`. Sem isso, os 5 retornos saem com o mesmo nome
+(`..._geral_...json`) e um sobrescreve o outro. Mudar o nome do vendedor muda onde o navegador guarda os dados: quem já
+trabalhou num arquivo antigo exporta o retorno e usa **Importar** no arquivo novo.
 
 ## Ciclo de melhoria (lapidação da base)
 

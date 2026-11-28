@@ -220,5 +220,3 @@ print(f"  Graus v1: {ref['account_grade'].value_counts().to_dict()}")
 print("Salvo: leads_qualificados.csv, leads_scored.csv, empresas_cadastro.csv")
 print(f"Tempo total: {(time.time() - t0) / 60:.1f} min")
 print("Próximo passo: python score_v3.py")
-python expandir_base.py
-python score_v3.py

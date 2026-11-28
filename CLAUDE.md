@@ -19,7 +19,12 @@ python score_v3.py              # filtros + score v3 + sinal comex (MDIC) → ba
 python gerar_html.py --lista piloto_lista.txt --nome "Piloto - Contêiner (top 50)"
 python gerar_planilha_piloto.py --vendedores "A,B,C,D,E"
 python analisar_retornos.py     # retornos dos vendedores → insights_consolidado.csv + relatorio_retornos.md
+python analisar_rd.py --planilha piloto_semana1.xlsx   # export do RD (pasta rd/) → placar_rd.csv + aba Placar
+python tests/rodar_testes.py    # testes (cópia temporária; não sobrescreve nada). Rodar antes de cada commit de código
 ```
+
+Instalar dependências: `python -m pip install -r requirements.txt` (testes também precisam do Playwright, ver o arquivo).
+Papéis: **André** = dono do produto e da relação com a diretora · **CTO** (usuário destas sessões) = código, stack e arquitetura.
 
 ## Ciclo de lapidação
 
@@ -58,5 +63,8 @@ revisão manual de 53 contas. Antes de commitar mudança de score ou cockpit, ch
 - Score v3.1 + reparos: bandeira de navio descartada, efeito trading/porto (FOB > 50× capital → Baixa),
   rateio do FOB proporcional ao capital, faixa de capital até R$1M = 0 ponto, grafia Paraty.
 - Receita: só arquivos 0-2 (Empresas 3-9 pendentes → cobertura de Empresas ~68%).
-- Código congelado até o piloto (reunião com a diretora em 26/11; gate em 09/12). Backlog depois disso:
+- Código congelado até o piloto (reunião com a diretora em 26/11; gate em 09/12 = apresentação do MVP).
+  Exceções permitidas no congelamento: material do piloto, reparos sem efeito no resultado e scripts novos de leitura
+  (ex.: `analisar_rd.py`, 28/11). Score, filtros e geradores não mudam.
+- `analisar_rd.py` ainda não foi validado com export real do RD (colunas, etapas e status no config, seção 6: PROVISÓRIO). Backlog depois disso:
   calibrar score com retorno do RD → modal provável por UF → leitura do RD/placar → radar mensal da Receita.
