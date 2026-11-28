@@ -1,4 +1,8 @@
-# CLAUDE.md — Lead-generator (B2B Sales Intelligence Engine)
+# CLAUDE.md — RegenLeads (B2B Sales Intelligence Engine)
+
+> Nome do produto: **RegenLeads** (decidido em 28/11/2026; antes "Lead-generator"). Use em docs, apresentação e telas novas.
+> **Exceção:** o valor `Origem = "Lead Generator"` (config.ORIGEM_PADRAO e planilha do piloto) é chave de atribuição no RD
+> e não muda para o piloto. Trocar só em carteira nova, combinado com o cliente.
 
 Base de contas para prospecção de um **agente de cargas** (forte em marítimo/contêiner), feita com dados públicos
 (Receita Federal + MDIC Comex Stat), com score próprio, cockpit HTML offline e exportação para o RD Station.

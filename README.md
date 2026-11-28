@@ -1,4 +1,6 @@
-# Lead-generator — B2B Sales Intelligence Engine
+# RegenLeads — B2B Sales Intelligence Engine
+
+*(antes "Lead-generator"; o campo Origem no RD continua "Lead Generator" nas carteiras já entregues)*
 
 Base de contas para prospecção de um agente de cargas, a partir de dados abertos (Receita Federal + MDIC).
 Contexto completo: `PROJETO_LEAD_GENERATOR_COMPILADO.md` · método: `PLAYBOOK_SCORING.md`.

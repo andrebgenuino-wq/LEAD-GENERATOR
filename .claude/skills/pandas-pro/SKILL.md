@@ -18,7 +18,7 @@ metadata:
 
 Expert pandas developer specializing in efficient data manipulation, analysis, and transformation workflows with production-grade performance patterns.
 
-## Neste projeto (Lead-generator) — vale acima do resto deste arquivo
+## Neste projeto (RegenLeads) — vale acima do resto deste arquivo
 
 - **Não imputar** valores faltantes com média/mediana/moda. Capital vazio tem regra própria (cai no porte v1) e
   "sem sinal" é informação. Faltante fica faltante ou ganha rótulo explícito.

@@ -1,6 +1,6 @@
 ---
 name: backtest-score
-description: Valida uma mudança no score do Lead-generator. Use sempre que mexer em config.py (pontos, CNAEs, faixas de capital, filtros, sinal comex, rateio do FOB) ou em score_v3.py, antes de dizer que a mudança está pronta ou de commitar. Roda o score_v3.py, lê o backtest [8] (S x N), compara a base nova com a anterior e confere a carteira fixa do piloto.
+description: Valida uma mudança no score do RegenLeads. Use sempre que mexer em config.py (pontos, CNAEs, faixas de capital, filtros, sinal comex, rateio do FOB) ou em score_v3.py, antes de dizer que a mudança está pronta ou de commitar. Roda o score_v3.py, lê o backtest [8] (S x N), compara a base nova com a anterior e confere a carteira fixa do piloto.
 ---
 
 # Backtest do score
